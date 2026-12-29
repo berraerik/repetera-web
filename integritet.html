@@ -11,16 +11,16 @@ a{color:#1a5fb4}
 </head>
 <body>
 <h1>Integritetspolicy för Repetera</h1>
-<p><em>Senast uppdaterad: 6 december 2026</em></p>
+<p><em>Senast uppdaterad: 29 december 2026</em></p>
 
 <h2>Vilka data appen hanterar</h2>
-<p>Repetera sparar det du själv lägger in i appen, till exempel det du repeterar och dina framsteg. Uppgifterna sparas på din telefon.</p>
+<p>Repetera är en kortapp för familjen. Appen sparar barnens profiler, kortlekar (med eventuella egna foton) och en logg över svaren. Uppgifterna sparas på telefonen.</p>
 
 <h2>Synk via Google Drive</h2>
-<p>Om du väljer att logga in med Google sparar appen en kopia av dina appdata i en dold appmapp (<code>appDataFolder</code>) i ditt eget Google Drive. Appen begär bara behörigheten <code>https://www.googleapis.com/auth/drive.appdata</code>. Det betyder att appen:</p>
+<p>Om du loggar in med Google använder appen ditt eget Google Drive på två sätt:</p>
 <ul>
-<li>bara kan läsa och skriva sina egna filer i den dolda appmappen,</li>
-<li>inte kan se, läsa eller ändra dina andra filer i Google Drive.</li>
+<li><strong>Synk mellan telefoner</strong> (<code>https://www.googleapis.com/auth/drive.appdata</code>): appen sparar sina egna filer i en dold appmapp (<code>appDataFolder</code>) i ditt Drive. Den kan bara läsa och skriva sina egna filer där.</li>
+<li><strong>Nya kortlekar</strong> (<code>https://www.googleapis.com/auth/drive.readonly</code>): appen letar efter mappen &rdquo;Repetera kortlekar&rdquo; och läser kortleksfiler (.json och .zip) som ligger i den. Behörigheten är bara för läsning. Appen läser inga andra filer, ändrar inget och raderar inget i ditt Drive.</li>
 </ul>
 
 <h2>Delning</h2>
